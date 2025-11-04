@@ -1,0 +1,63 @@
+# ============================================
+# 🚀 Proyecto Biblioteca - Spring Boot (Java 21)
+# ============================================
+
+# --- IntelliJ IDEA ---
+.idea/
+*.iml
+out/
+*.iws
+*.ipr
+
+# --- Maven target directory ---
+target/
+
+# --- Build y logs ---
+*.class
+*.log
+*.tmp# Ejemplo de configuración para proyecto Biblioteca
+
+     spring.datasource.url=jdbc:mysql://localhost:3306/biblioteca?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+     spring.datasource.username=root
+     spring.datasource.password=tu_password_aqui
+
+     spring.jpa.hibernate.ddl-auto=update
+     spring.jpa.show-sql=true
+     spring.jpa.properties.hibernate.format_sql=true
+
+     server.port=8080
+
+*.bak
+*.swp
+*.swo
+
+# --- Archivos de sistema ---
+.DS_Store
+Thumbs.db
+
+# --- Archivos de configuración local ---
+# (NO subir tus credenciales)
+application.properties
+
+# --- Archivos de entorno ---
+.env
+*.env
+
+# --- Backup o temporales ---
+*.old
+*.orig
+*.rej
+
+# --- Archivos ZIP, RAR, 7z ---
+*.zip
+*.rar
+*.7z
+
+# --- Archivos de test locales ---
+/test-output/
+/logs/
+/reports/
+
+# --- Configuraciones específicas de usuario ---
+.vscode/
+*.code-workspace
